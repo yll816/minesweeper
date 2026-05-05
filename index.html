@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minesweeper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Minesweeper</h1>
+    <div class="controls">
+      <div class="difficulty">
+        <button class="diff-btn active" data-level="easy">Easy</button>
+        <button class="diff-btn" data-level="medium">Medium</button>
+        <button class="diff-btn" data-level="hard">Hard</button>
+        <button class="diff-btn" data-level="extreme">Extreme</button>
+      </div>
+    </div>
+    <div class="hud">
+      <div class="mines-counter">
+        <span class="icon">&#128163;</span>
+        <span id="mines-left">0</span>
+      </div>
+      <button id="reset-face">😊</button>
+      <div class="timer">
+        <span class="icon">&#9201;</span>
+        <span id="time">000</span>
+      </div>
+    </div>
+    <div class="board-wrapper">
+      <div class="board" id="board"></div>
+      <div class="leaderboard" id="leaderboard">
+        <h3>🏆 Best Times</h3>
+        <div id="leaderboard-list"></div>
+      </div>
+    </div>
+    <div class="message" id="message"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
